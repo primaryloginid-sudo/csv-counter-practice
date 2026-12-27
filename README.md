@@ -9,7 +9,7 @@ A lightweight Python script that reads a CSV file and outputs total record count
 
 1. **Clone the repository:**
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL>
+   git clone https://github.com/primaryloginid-sudo/csv-counter-practice
    cd csv-counter-practice
    ```
 
